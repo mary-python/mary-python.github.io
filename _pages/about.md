@@ -7,20 +7,21 @@ redirect_from:
   - /about.html
 ---
 
-I am a Data Scientist at the [Infectious Diseases Data Observatory (IDDO)](https://www.iddo.org/), based at the University of Oxford's Centre for Tropical Medicine and Global Health.
+As of January 2027, I have completed a postdoctoral role as a Data Scientist at the [Infectious Diseases Data Observatory (IDDO)](https://www.iddo.org/), based at the University of Oxford's Centre for Tropical Medicine and Global Health.
 
-My work involves analysing large clinical datasets and developing statistical methods to improve our understanding and treatment of infectious diseases.
+My work involved analysing large clinical datasets and developing statistical methods to improve our understanding and treatment of infectious diseases.
 
-My current research focuses on improving the diagnosis and care of patients with suspected severe malaria.
+My research focused on improving the diagnosis and care of patients with suspected severe malaria.
 
 News
 ------
+* January 2027: Completed postdoctoral role as Data Scientist at [IDDO, University of Oxford](https://www.iddo.org/).
 * July 2025: Graduated from PhD degree at University of Warwick.
 * May 2025: Awarded PhD degree in Computer Science by University of Warwick.
 * April 2025: Submitted final version of PhD thesis.
 * March 2025: Submitted minor corrections for PhD thesis; accepted by examiners in the same month.
 * February 2025: Defended PhD thesis titled "Differentially Private Methods for Releasing Aggregated Multi-Dimensional Messages".
-* January 2025: Started postdoctoral role as Data Scientist at [IDDO, Oxford](https://www.iddo.org/).
+* January 2025: Started postdoctoral role as Data Scientist at [IDDO, University of Oxford](https://www.iddo.org/).
 * November 2024: Submitted PhD thesis titled "Differentially Private Methods for Releasing Aggregated Multi-Dimensional Messages".
 * March 2023: Won Best Presentation Award at the [Warwick Postgraduate Colloquium in Computer Science](https://warwick.ac.uk/fac/sci/dcs/research/wpccs/wpccs23/), "Theory and Foundations" track, WPCCS'23.
 * December 2022: Was Invited Poster Presenter at the [Applied Statistics and Risk Unit Partnership Day](https://warwick.ac.uk/fac/sci/statistics/asru/registration-page-2022n/).
